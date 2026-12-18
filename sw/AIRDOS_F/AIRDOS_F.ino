@@ -368,7 +368,7 @@ void loop()
     uint32_t dose=0;
     #define RANGE 252
 
-    for(int n=noise; n<(base_offset+RANGE); n++)  
+    for(unsigned int n=noise; n<(base_offset+RANGE); n++)  
     {
       dose += histogram[n]; 
     }
@@ -388,7 +388,7 @@ void loop()
     dataString += ",";
     dataString += String(offset);
     
-    for(int n=base_offset; n<(base_offset+RANGE); n++)  
+    for(unsigned int n=base_offset; n<(base_offset+RANGE); n++)  
     {
       dataString += ",";
       dataString += String(histogram[n]); 
